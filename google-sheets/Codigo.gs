@@ -26,7 +26,7 @@ const HEADERS = ["Fecha", "Nombre", "Empresa", "Correo", "Cesta", "Precio (IVA i
 const SHEET_P = "Propuestas";
 const HEADERS_P = ["Fecha", "Empresa", "Correo", "Cestas", "Unidades", "Total estimado (IVA incl.)", "Dirección de envío", "Población", "CP", "Comentarios", "Correo automático", "Estado", "Responsable", "Notas"];
 const ESTADOS = ["Pendiente", "Contactado", "Presupuesto enviado", "Pedido cerrado", "Descartado"];
-const FREE_SHIP = 800; // envío gratis desde esta base imponible (sin IVA), un único punto en la península
+const FREE_SHIP = 900; // envío gratis desde esta base imponible (sin IVA), un único punto en la península
 const HIGHLIGHTS = ["lote-5", "lote-11", "jamonero-21", "cesta-41"];
 
 
